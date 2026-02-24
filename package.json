@@ -1,0 +1,14 @@
+{
+    "name": "inventory-management-app",
+    "version": "1.0.0",
+    "description": "Full-stack Inventory Management App",
+    "scripts": {
+        "start": "npm start --prefix server",
+        "server": "npm run dev --prefix server",
+        "client": "npm run dev --prefix client",
+        "dev": "concurrently \"npm run server\" \"npm run client\""
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
